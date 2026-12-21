@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شب یلدا مبارک</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- پرده خوشامدگویی و باز شدن سینمایی سایت -->
+  <div class="splash" id="splash" aria-hidden="false">
+    <div class="splash-glow"></div>
+    <div class="splash-content">
+      <div class="splash-seal">🍉</div>
+      <p class="splash-kicker">یک دقیقه بیشتر، برای کنار هم بودن</p>
+      <h1 class="splash-title">یلدایتان مبارک</h1>
+      <button class="splash-btn" id="enterBtn" type="button">ورود به شب یلدا</button>
+    </div>
+  </div>
+
+  <canvas id="particles"></canvas>
+
+  <main class="container" id="mainSite">
+    <div class="badge">✨ بلندترین شب سال ✨</div>
+
+    <!-- برای قرار دادن عکس، فایل را با نام yalda.jpg داخل assets بگذارید و خط img را از کامنت خارج کنید -->
+    <div class="photo-box">
+      <!-- <img src="assets/yalda.jpg" alt="شب یلدا" /> -->
+      <span>🍉</span>
+    </div>
+
+    <h1 class="hero-title">شب یلدا مبارک</h1>
+    <p class="subtitle">
+      زمستانتان سفید و سلامت، دلتان گرم به نور امید و شادی‌هایتان به بلندیِ همین شب زیبا.
+    </p>
+
+    <div class="btn-group">
+      <button class="btn" id="openLetterBtn" type="button">باز کردن پیام تبریک 💌</button>
+      <button class="btn btn-outline" id="openHafezBtn" type="button">گرفتن فال حافظ 📜</button>
+    </div>
+
+    <section class="wishes">
+      <h2>آیین‌های شیرین یلدا</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">🍉</div>
+          <h3>انار و هندوانه</h3>
+          <p>نماد برکت، سرخی خورشید و گرمای زندگی در دل زمستان.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📖</div>
+          <h3>فال حافظ</h3>
+          <p>شنیدن نغمه‌ی امید و عشق از لسان‌الغیب در جمع خانواده.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🕯️</div>
+          <h3>یک دقیقه بیشتر</h3>
+          <p>فرصتی برای خنده، گفتگو و ساختن خاطرات ماندگار.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="btn-secondary" id="sparkleBtn" type="button">جشن انار و نور ✨</button>
+    </div>
+
+    <footer class="footer">ساخته شده با عشق برای شب یلدا</footer>
+  </main>
+
+  <!-- مودال / کادر جداگانه برای پیام تبریک یلدا -->
+  <div class="modal-backdrop" id="letterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <div class="modal-card">
+      <button class="modal-close" data-close="letterModal" type="button" aria-label="بستن">✕</button>
+      <div class="modal-badge">💌 پیام تبریک یلدا</div>
+      <h2 id="letterTitle">عزیزان من،</h2>
+      <div class="modal-body">
+        <p>
+          شب یلدا بهانه‌ای است برای اینکه یادمان بماند در کنار هم بودن، زیباترین هدیه‌ی زندگی است.
+          امیدوارم غم‌هایتان به کوتاهی روزهای پاییز و شادی‌هایتان به بلندی شب یلدا باشد.
+        </p>
+        <p>
+          آرزو می‌کنم همیشه دلتان گرم، لبتان خندان و روزگارتان پر از برکت، آرامش و سلامتی باشد.
+        </p>
+        <div class="signature">با آرزوی بهترین‌ها، علیرضا ❤️</div>
+      </div>
+      <button class="btn modal-done-btn" data-close="letterModal" type="button">بستن پیام</button>
+    </div>
+  </div>
+
+  <!-- مودال / کادر جداگانه برای فال حافظ -->
+  <div class="modal-backdrop" id="hafezModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="hafezTitle">
+    <div class="modal-card hafez-card">
+      <button class="modal-close" data-close="hafezModal" type="button" aria-label="بستن">✕</button>
+      <div class="modal-badge">📜 فال حافظ شب یلدا</div>
+      <h2 id="hafezTitle">نیت کنید...</h2>
+      <div class="modal-body">
+        <blockquote class="poem" id="hafezPoem"></blockquote>
+        <p class="meaning" id="hafezMeaning"></p>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="newFalBtn" type="button">فال جدید 🔄</button>
+        <button class="btn-secondary" data-close="hafezModal" type="button">بستن</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
